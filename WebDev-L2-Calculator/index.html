@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Modern responsive calculator built with HTML5, CSS3, and Vanilla JavaScript for Oasis Infobyte Level 2 Task 1."
+  />
+  <title>Modern Calculator | Oasis Infobyte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="calculator" aria-label="Modern Calculator">
+      <header class="calculator-header">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <h1 class="brand-title">Calculator</h1>
+        </div>
+        <span class="brand-badge">Standard</span>
+      </header>
+
+      <div class="display" role="region" aria-label="Calculator display" aria-live="polite">
+        <div
+          id="expression-display"
+          class="display-expression"
+          aria-label="Current expression"
+        ></div>
+        <div
+          id="result-display"
+          class="display-result"
+          aria-label="Calculated result"
+        >0</div>
+      </div>
+
+      <div class="keypad" role="group" aria-label="Calculator keypad">
+        <button
+          type="button"
+          class="btn btn-utility btn-span-2"
+          data-action="clear"
+          data-key="Escape"
+          aria-label="Clear all"
+        >
+          C
+        </button>
+        <button
+          type="button"
+          class="btn btn-utility"
+          data-action="backspace"
+          data-key="Backspace"
+          aria-label="Backspace"
+        >
+          ⌫
+        </button>
+        <button
+          type="button"
+          class="btn btn-operator"
+          data-action="operator"
+          data-value="÷"
+          data-key="/"
+          aria-label="Divide"
+        >
+          ÷
+        </button>
+
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="7" data-key="7">7</button>
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="8" data-key="8">8</button>
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="9" data-key="9">9</button>
+        <button
+          type="button"
+          class="btn btn-operator"
+          data-action="operator"
+          data-value="×"
+          data-key="*"
+          aria-label="Multiply"
+        >
+          ×
+        </button>
+
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="4" data-key="4">4</button>
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="5" data-key="5">5</button>
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="6" data-key="6">6</button>
+        <button
+          type="button"
+          class="btn btn-operator"
+          data-action="operator"
+          data-value="-"
+          data-key="-"
+          aria-label="Subtract"
+        >
+          -
+        </button>
+
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="1" data-key="1">1</button>
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="2" data-key="2">2</button>
+        <button type="button" class="btn btn-digit" data-action="digit" data-value="3" data-key="3">3</button>
+        <button
+          type="button"
+          class="btn btn-operator"
+          data-action="operator"
+          data-value="+"
+          data-key="+"
+          aria-label="Add"
+        >
+          +
+        </button>
+
+        <button type="button" class="btn btn-digit btn-span-2" data-action="digit" data-value="0" data-key="0">0</button>
+        <button
+          type="button"
+          class="btn btn-digit"
+          data-action="decimal"
+          data-value="."
+          data-key="."
+          aria-label="Decimal point"
+        >
+          .
+        </button>
+        <button
+          type="button"
+          class="btn btn-equals"
+          data-action="equals"
+          data-key="Enter"
+          aria-label="Equals"
+        >
+          =
+        </button>
+      </div>
+
+      <footer class="calculator-footer">
+        <span>Keyboard supported: 0–9, +, -, *, /, Enter, Backspace, Esc</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
