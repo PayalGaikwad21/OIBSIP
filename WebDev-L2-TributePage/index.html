@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A historically grounded tribute to Chhatrapati Shivaji Maharaj (1630–1680), founder of Hindavi Swarajya, visionary administrator, and pioneer of the Maratha Navy.">
+  <meta name="theme-color" content="#0B162C">
+  <title>Chhatrapati Shivaji Maharaj — Architect of Hindavi Swarajya | Tribute</title>
+
+  <!-- Google Fonts: Cinzel (Display), Cormorant Garamond (Editorial Serif), Plus Jakarta Sans (UI/Body), Noto Sans Devanagari (Sanskrit Rajmudra) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add('js-enabled');
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="#hero" aria-label="Chhatrapati Shivaji Maharaj Tribute Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" stroke="currentColor" stroke-width="2" fill="rgba(212,175,55,0.12)"/>
+            <polygon points="14,7 26,7 33,14 33,26 26,33 14,33 7,26 7,14" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2"/>
+            <path d="M13 24C16.5 26 23.5 26 27 24C24 22.5 16 22.5 13 24Z" fill="#FF6B1A"/>
+            <circle cx="20" cy="17" r="4" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Swarajya</span>
+          <span class="brand-sub">Historical Tribute</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#hero">Home</a></li>
+          <li><a class="nav-link" href="#biography">Biography</a></li>
+          <li><a class="nav-link" href="#rajmudra">Rajmudra</a></li>
+          <li><a class="nav-link" href="#timeline">Timeline</a></li>
+          <li><a class="nav-link" href="#governance">Governance</a></li>
+          <li><a class="nav-link" href="#sources">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            1630 – 1680 • Sovereign of Hindavi Swarajya
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            Chhatrapati<br>
+            <span class="title-accent">Shivaji Maharaj</span>
+          </h1>
+          <p class="hero-tagline">
+            Architect of Hindavi Swarajya, master of Sahyadri warfare, and pioneer of just, people-centric governance.
+          </p>
+          <p class="hero-lead">
+            Born at Shivneri Fort and crowned Sovereign at Raigad in 1674, Chhatrapati Shivaji Maharaj united mountain forts, disciplined administration, and India's early modern naval defence into an enduring legacy of self-rule and dignity.
+          </p>
+
+          <ul class="hero-highlights" aria-label="Key historical distinctions">
+            <li><strong>1630</strong><span>Born at Shivneri Fort</span></li>
+            <li><strong>1674</strong><span>Coronation at Raigad</span></li>
+            <li><strong>Ashta Pradhan</strong><span>8-Minister Council</span></li>
+            <li><strong>Maratha Navy</strong><span>Coastal &amp; Sea Forts</span></li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#biography">Read Biography</a>
+            <a class="btn btn-secondary" href="#timeline">Explore Timeline</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait-card">
+          <div class="portrait-frame">
+            <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+            <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+            <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+            <span class="corner-ornament corner-br" aria-hidden="true"></span>
+            <img
+              id="hero-portrait-img"
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Shivaji_British_Museum.jpg?width=800"
+              data-fallback-src="https://commons.wikimedia.org/wiki/Special:FilePath/Shivaji_Rijksmuseum.jpg?width=800"
+              alt="17th-century Deccan portrait painting of Chhatrapati Shivaji Maharaj holding a sword in profile, housed at the British Museum"
+              width="640"
+              height="800"
+              decoding="async"
+              fetchpriority="high">
+          </div>
+          <figcaption class="portrait-caption">
+            <span class="caption-badge">Public Domain • British Museum</span>
+            <p>
+              Contemporary Deccan/Golconda portrait (c. 1680–1687). Source:
+              <a href="https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+            </p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Biography Section (Warm Ivory Background) -->
+    <section class="section section-ivory" id="biography" aria-labelledby="biography-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Life &amp; Formative Vision</p>
+          <h2 class="section-title" id="biography-heading">Biography of a Visionary Sovereign</h2>
+          <div class="maratha-divider" aria-hidden="true">
+            <span></span><i></i><span></span>
+          </div>
+        </div>
+
+        <div class="biography-layout">
+          <article class="biography-prose reveal">
+            <p class="drop-cap">
+              Born on 19 February 1630 at the hill fortress of Shivneri near Pune—with certain older chronicles recording 1627—Shivaji Bhonsle grew up in an era when the Deccan was contested by the Sultanates of Bijapur and Ahmadnagar alongside the expanding Mughal Empire. While his father, Shahaji Raje Bhonsle, served as a prominent military commander in the Deccan courts, young Shivaji was raised in Pune under the moral and intellectual stewardship of his mother, Rajmata Jijabai, and the administrative mentorship of Dadaji Kondadev. Surrounded by the rugged Sahyadri mountain ranges, he gained firsthand mastery of local geography, revenue administration, and the lived hardships of ordinary cultivators.
+            </p>
+            <p>
+              Driven by the ideal of <em>Hindavi Swarajya</em>—self-rule rooted in justice and indigenous sovereignty—Shivaji began uniting loyal comrades from the Maval valleys in his teens and captured Torna Fort in 1646, followed swiftly by strategic strongholds such as Rajgad, Kondhana, and Purandar. Recognizing the imbalance between small Maratha bands and vast imperial armies, he refined rapid guerrilla tactics known as <em>Ganimi Kava</em>, emphasizing mobility, intelligence networks, and mountain defence. His decisive victory over the veteran Bijapuri general Afzal Khan at Pratapgad in November 1659, the valiant rearguard sacrifice at Pavan Khind in 1660, and his daring escape from Mughal house arrest in Agra in August 1666 established his reputation across the subcontinent as an astute strategist.
+            </p>
+            <p>
+              On 6 June 1674, Shivaji Maharaj was formally crowned <em>Chhatrapati</em> (Sovereign Monarch) at Raigad Fort in a ceremony that proclaimed an independent Maratha state. Far beyond battlefield triumphs, he instituted a disciplined civil administration centered on the <em>Ashta Pradhan Mandal</em>—an eight-minister council built on non-hereditary merit rather than feudal privilege. He reformed land revenue assessment to curb arbitrary extraction by intermediaries, maintained a salaried standing army with strict codes of conduct, and pioneered an indigenous Maratha Navy supported by formidable sea forts such as Sindhudurg and Vijaydurg to safeguard India's western coastline against European and regional maritime powers.
+            </p>
+            <p>
+              Equally defining was Chhatrapati Shivaji Maharaj's commitment to ethical statecraft, respect for women, and protection of citizens regardless of creed. Historical records document his strict orders forbidding harm to non-combatants, agricultural fields, and places of worship of any faith during military campaigns, as well as the principles of welfare and statecraft later preserved in the 1715 Maratha treatise <em>Ajnapatra</em>. When he passed away at Raigad Fort on 3 April 1680 at the age of fifty, he left behind not merely a network of forts and territories, but an enduring political ideal in which royal authority existed solely for the security and prosperity of the people.
+            </p>
+          </article>
+
+          <aside class="profile-card reveal" aria-label="Historical Quick Facts">
+            <div class="profile-card-header">
+              <span class="profile-tag">Historical Dossier</span>
+              <h3>Sovereign Profile</h3>
+            </div>
+            <dl class="profile-list">
+              <div>
+                <dt>Birth</dt>
+                <dd>19 February 1630, Shivneri Fort <small>(official Maharashtra Govt. date; some sources cite 1627)</small></dd>
+              </div>
+              <div>
+                <dt>Parents</dt>
+                <dd>Shahaji Raje Bhonsle &amp; Rajmata Jijabai</dd>
+              </div>
+              <div>
+                <dt>Coronation</dt>
+                <dd>6 June 1674, Raigad Fort (<em>Chhatrapati</em>)</dd>
+              </div>
+              <div>
+                <dt>Capital Seat</dt>
+                <dd>Raigad Fort, Sahyadri Range</dd>
+              </div>
+              <div>
+                <dt>Administration</dt>
+                <dd>Ashta Pradhan Mandal (Council of 8 Ministers)</dd>
+              </div>
+              <div>
+                <dt>Key Naval Forts</dt>
+                <dd>Sindhudurg, Vijaydurg, Suvarnadurg, Khanderi</dd>
+              </div>
+              <div>
+                <dt>Passing</dt>
+                <dd>3 April 1680, Raigad Fort (Age 50)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inspirational Quote & Rajmudra Section (Deep Indigo/Navy Accent Background) -->
+    <section class="section section-rajmudra" id="rajmudra" aria-labelledby="rajmudra-heading">
+      <div class="container rajmudra-container reveal">
+        <div class="rajmudra-seal-wrap" aria-hidden="true">
+          <svg class="rajmudra-svg" viewBox="0 0 180 180" width="144" height="144" fill="none">
+            <polygon points="56,10 124,10 170,56 170,124 124,170 56,170 10,124 10,56" stroke="#D4AF37" stroke-width="2.5" fill="rgba(212,175,55,0.08)"/>
+            <polygon points="62,20 118,20 160,62 160,118 118,160 62,160 20,118 20,62" stroke="#FF6B1A" stroke-width="1.2" stroke-dasharray="4 3"/>
+            <circle cx="90" cy="90" r="46" stroke="#D4AF37" stroke-width="1.2" opacity="0.6"/>
+            <path d="M62 108C78 122 102 122 118 108C105 113 75 113 62 108Z" fill="#E5C158"/>
+            <text x="90" y="83" text-anchor="middle" fill="#FAF5EB" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="2">RAJMUDRA</text>
+            <text x="90" y="100" text-anchor="middle" fill="#E5C158" font-family="Plus Jakarta Sans, sans-serif" font-size="9" letter-spacing="1.8">ASHTAKONI SEAL</text>
+          </svg>
+        </div>
+
+        <p class="section-eyebrow light">Royal Seal &amp; Guiding Philosophy</p>
+        <h2 class="section-title light" id="rajmudra-heading">The Sanskrit Rajmudra</h2>
+
+        <blockquote class="rajmudra-quote" cite="https://en.wikipedia.org/wiki/Rajmudra">
+          <p class="quote-sanskrit" lang="sa">
+            “प्रतिपच्चंद्रलेखेव वर्धिष्णुर्विश्ववंदिता।<br>
+            शाहसूनोः शिवस्यैषा मुद्रा भद्राय राजते॥”
+          </p>
+          <p class="quote-translit">
+            Pratipaccandralekheva vardhiṣṇurviśvavanditā |<br>
+            Śāhasūnoḥ śivasyaiṣā mudrā bhadrāya rājate ||
+          </p>
+          <p class="quote-translation">
+            “Just as the crescent moon of the first day of the waxing fortnight grows brighter day by day and is revered by the world, this royal seal of Shivaji, son of Shahaji, shines forth solely for the welfare and prosperity of the people.”
+          </p>
+          <footer class="quote-attribution">
+            <cite>Official Sanskrit Rajmudra of Chhatrapati Shivaji Maharaj</cite>
+            <span>Used on royal decrees from c. 1642 CE; recorded in contemporary <em>sanads</em> and Paramananda's <em>Shivabharata</em>.</span>
+          </footer>
+        </blockquote>
+
+        <p class="rajmudra-context">
+          At a time when Deccan courts used Persian for official seals, adopting Sanskrit on an octagonal (<em>Ashtakoni</em>) seal was a deliberate declaration of cultural renewal and accountable governance—anchoring sovereignty in <em>bhadraya</em>, the well-being of all subjects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Timeline Section (Deep Royal Navy Background) -->
+    <section class="section section-navy" id="timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-header light reveal">
+          <p class="section-eyebrow light">Chronicle of Swarajya</p>
+          <h2 class="section-title light" id="timeline-heading">Major Life Events &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Verified historical milestones tracing Chhatrapati Shivaji Maharaj's journey from the hill forts of Pune to sovereign coronation at Raigad.
+          </p>
+          <div class="maratha-divider" aria-hidden="true">
+            <span></span><i></i><span></span>
+          </div>
+        </div>
+
+        <div class="timeline-controls reveal" role="group" aria-label="Filter timeline by historical era">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Milestones</button>
+          <button type="button" class="filter-btn" data-filter="early" aria-pressed="false">Early Foundations (1630–1660)</button>
+          <button type="button" class="filter-btn" data-filter="resistance" aria-pressed="false">Imperial Resistance (1663–1666)</button>
+          <button type="button" class="filter-btn" data-filter="sovereignty" aria-pressed="false">Sovereignty &amp; Legacy (1674–1680)</button>
+        </div>
+
+        <p class="timeline-status sr-only" id="timeline-status" aria-live="polite">Showing all 11 historical milestones.</p>
+
+        <ol class="timeline-list" id="timeline-list">
+          <li class="timeline-item reveal" data-era="early">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1630-02-19">19 February 1630</time>
+              <h3>Birth at Shivneri Fort</h3>
+              <p>
+                Born to Shahaji Raje Bhonsle and Rajmata Jijabai at the hill fortress of Shivneri near Junnar. Jijabai instilled in him a deep grounding in statecraft, ethics, and duty toward the people.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="early">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1646">1646</time>
+              <h3>Capture of Torna Fort (Prachandagad)</h3>
+              <p>
+                At sixteen, Shivaji captured Torna Fort from Bijapuri control, marking his first major military stronghold and initiating the systematic fortification of the Sahyadri hills, including Rajgad.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="early">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1659-11-10">10 November 1659</time>
+              <h3>Victory at the Battle of Pratapgad</h3>
+              <p>
+                Confronted and defeated the formidable Bijapur general Afzal Khan at the foot of Pratapgad Fort through strategic foresight, intelligence, and disciplined mountain warfare—establishing Maratha ascendancy.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="early">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1660-07-13">13 July 1660</time>
+              <h3>Heroic Rearguard at Pavan Khind</h3>
+              <p>
+                After slipping past the prolonged Bijapuri siege of Panhala Fort, Shivaji reached Vishalgad safely while commander Baji Prabhu Deshpande and his Bandal warriors held the narrow Ghodkhind pass to the last breath.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="resistance">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1663-04-05">5 April 1663</time>
+              <h3>Daring Night Raid on Shaista Khan</h3>
+              <p>
+                Led a small, swift force into Lal Mahal in Pune—the heavily guarded headquarters of Mughal Viceroy Shaista Khan—wounding the commander and shattering imperial complacency in the Deccan.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="resistance">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1664">1664</time>
+              <h3>Surat Expedition &amp; Sindhudurg Foundation</h3>
+              <p>
+                Conducted a strategic raid on the Mughal port of Surat to replenish Swarajya's treasury while sparing charitable and religious institutions, and initiated construction of the invincible island sea fort Sindhudurg off Malvan.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="resistance">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1665-06-11">11 June 1665</time>
+              <h3>Treaty of Purandar</h3>
+              <p>
+                Signed a pragmatic diplomatic truce with Mughal general Mirza Raja Jai Singh, temporarily ceding twenty-three forts to preserve his core administration and forces for future resurgence.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="resistance">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1666-08-17">17 August 1666</time>
+              <h3>Historic Escape from Agra</h3>
+              <p>
+                Placed under armed Mughal surveillance in Agra after protesting his treatment at Emperor Aurangzeb's court, Shivaji orchestrated an ingenious escape with his son Sambhaji and returned safely to Raigad.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="sovereignty">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1674-06-06">6 June 1674</time>
+              <h3>Coronation as Chhatrapati at Raigad</h3>
+              <p>
+                Formally crowned Sovereign Monarch (<em>Chhatrapati</em>) at Raigad Fort on Jyeshtha Shuddha Trayodashi (1596 Shaka), inaugurating the Rajyabhishek Shaka era, minting sovereign currency, and formalizing the Ashta Pradhan council.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="sovereignty">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1677">1677 – 1678</time>
+              <h3>Dakshin Digvijaya (Southern Campaign)</h3>
+              <p>
+                Launched a sweeping expedition across southern India, securing strategic fortresses such as Gingee and Vellore and forging alliances that later shielded the Maratha kingdom during decades of Mughal conflict.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" data-era="sovereignty">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="1680-04-03">3 April 1680</time>
+              <h3>Passing at Raigad Fort</h3>
+              <p>
+                Passed away at his capital Raigad at age fifty, leaving behind over three hundred forts, an organized navy, a merit-based cabinet, and the enduring ideal of Hindavi Swarajya.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Governance & Ashta Pradhan Section (Warm Sand-Parchment Background) -->
+    <section class="section section-sand" id="governance" aria-labelledby="governance-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Statecraft &amp; Institutions</p>
+          <h2 class="section-title" id="governance-heading">Governance &amp; The Ashta Pradhan Mandal</h2>
+          <p class="section-subtitle dark">
+            Chhatrapati Shivaji Maharaj paired military agility with institutional discipline—replacing hereditary feudalism with salaried meritocracy, maritime defense, and peasant protection.
+          </p>
+          <div class="maratha-divider" aria-hidden="true">
+            <span></span><i></i><span></span>
+          </div>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <span class="pillar-number" aria-hidden="true">01</span>
+            <h3>Merit-Based Civil Order</h3>
+            <p>
+              Ministerial offices under the 1674 framework were strictly non-hereditary. Officials and soldiers received direct salaries rather than unchecked land grants (<em>jagirs</em>), curbing exploitation of villagers.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-number" aria-hidden="true">02</span>
+            <h3>Father of the Indian Navy</h3>
+            <p>
+              Recognizing that control of the Konkan coast meant sovereignty over trade and defence, he built warships such as <em>Gurabs</em> and <em>Galbats</em> anchored by sea fortresses like Sindhudurg and Vijaydurg.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-number" aria-hidden="true">03</span>
+            <h3>Discipline &amp; Pluralism</h3>
+            <p>
+              Strict royal ordinances safeguarded women, prisoners, and farmers, and protected mosques, churches, and temples alike. Soldiers who violated civilian protections faced severe accountability.
+            </p>
+          </article>
+        </div>
+
+        <div class="council-wrapper reveal">
+          <div class="council-heading">
+            <h3>The Ashta Pradhan (Council of Eight Ministers, 1674)</h3>
+            <p>Except for the Chief Justice (<em>Nyayadhish</em>) and High Priest (<em>Panditrao</em>), ministers also held active military responsibilities when called upon by the Chhatrapati.</p>
+          </div>
+
+          <div class="council-grid">
+            <article class="minister-card">
+              <span class="minister-rank">Prime Minister</span>
+              <h4>Peshwa (Pantpradhan)</h4>
+              <p>Headed general administration, supervised state welfare, and counter-sealed royal edicts.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Finance Minister</span>
+              <h4>Amatya (Mujumdar)</h4>
+              <p>Oversaw state treasury, revenue assessment, and auditing of income and expenditure.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Royal Secretary</span>
+              <h4>Sachiv (Shurunavis)</h4>
+              <p>Drafted official royal correspondence and monitored administrative and land records.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Interior &amp; Intelligence</span>
+              <h4>Mantri (Waqia-Navis)</h4>
+              <p>Maintained internal security, intelligence networks, and daily court chronicles.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Commander-in-Chief</span>
+              <h4>Senapati (Sar-i-Naubat)</h4>
+              <p>Led army organization, recruitment, fortress provisioning, and campaign strategy.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Foreign Affairs</span>
+              <h4>Sumant (Dabir)</h4>
+              <p>Handled diplomacy, treaties, envoys, and relations with neighboring powers.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Chief Justice</span>
+              <h4>Nyayadhish</h4>
+              <p>Administered civil and criminal justice across the kingdom according to law and custom.</p>
+            </article>
+            <article class="minister-card">
+              <span class="minister-rank">Religious Affairs</span>
+              <h4>Panditrao</h4>
+              <p>Supervised charitable grants, scholarly patronage, ceremonies, and public morality.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Historical Sources & References Section (Deep Navy Background) -->
+    <section class="section section-sources" id="sources" aria-labelledby="sources-heading">
+      <div class="container">
+        <div class="section-header light reveal">
+          <p class="section-eyebrow light">Archival Integrity</p>
+          <h2 class="section-title light" id="sources-heading">Historical Sources &amp; Attribution</h2>
+          <p class="section-subtitle">
+            All dates, administrative structures, and inscriptions presented on this tribute page are cross-checked against primary Maratha chronicles, standard scholarship, and museum archives.
+          </p>
+          <div class="maratha-divider" aria-hidden="true">
+            <span></span><i></i><span></span>
+          </div>
+        </div>
+
+        <ul class="sources-grid reveal">
+          <li class="source-card">
+            <h3>Primary Chronicles &amp; Treatises</h3>
+            <p>
+              <em>Shivabharata</em> by Kavindra Paramananda (contemporary Sanskrit epic); <em>Sabhasad Bakhar</em> by Krishnaji Anant Sabhasad (1697); and <em>Ajnapatra</em> by Ramchandra Pant Amatya (1715), detailing Maratha governance and fort policy.
+            </p>
+          </li>
+          <li class="source-card">
+            <h3>Historiography &amp; Official Records</h3>
+            <p>
+              Sir Jadunath Sarkar, <em>Shivaji and His Times</em>; Maharashtra State Gazetteers &amp; official Government of Maharashtra birth-date notification (19 February 1630); and
+              <a href="https://www.britannica.com/biography/Shivaji" target="_blank" rel="noopener noreferrer">Encyclopaedia Britannica</a>.
+            </p>
+          </li>
+          <li class="source-card">
+            <h3>Public-Domain Artwork Attribution</h3>
+            <p>
+              Primary portrait: 17th-century Golconda miniature painting (c. 1680–1687), British Museum, via
+              <a href="https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+              Fallback portrait: Rijksmuseum collection (c. 1680), via
+              <a href="https://commons.wikimedia.org/wiki/File:Shivaji_Rijksmuseum.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Chhatrapati Shivaji Maharaj (1630 – 1680)</p>
+        <p class="footer-note">
+          Created with deep respect as a Tribute Page for the Oasis Infobyte Web Development &amp; Designing Internship (Level 2, Task 2).
+        </p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#hero">Top</a>
+        <a href="#biography">Biography</a>
+        <a href="#rajmudra">Rajmudra</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#governance">Governance</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
