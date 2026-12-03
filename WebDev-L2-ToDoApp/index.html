@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TaskFlow — A modern, responsive To-Do productivity dashboard built with HTML5, CSS3, and Vanilla JavaScript." />
+  <title>TaskFlow — Productivity To-Do Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Dashboard Header -->
+    <header class="app-header">
+      <div class="brand-group">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 11l3 3L22 4" />
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="app-title">TaskFlow</h1>
+          <p class="app-subtitle">Organize your day with clarity and focus</p>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <div class="date-pill" id="currentDateLabel" aria-label="Today's date"></div>
+        <div class="progress-summary" aria-label="Task completion progress">
+          <div class="progress-text">
+            <span>Completion</span>
+            <strong id="completionPercent">0%</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="completionProgressBar">
+            <div class="progress-fill" id="completionProgressFill"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-main">
+      <!-- Live region for screen-reader status announcements -->
+      <div id="srAnnouncer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Statistics Cards -->
+      <section class="stats-grid" aria-label="Task statistics">
+        <article class="stat-card stat-card--total">
+          <div class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <line x1="7" y1="9" x2="17" y2="9" />
+              <line x1="7" y1="13" x2="17" y2="13" />
+              <line x1="7" y1="17" x2="13" y2="17" />
+            </svg>
+          </div>
+          <div class="stat-content">
+            <span class="stat-label">Total Tasks</span>
+            <strong class="stat-value" id="totalCount">0</strong>
+          </div>
+        </article>
+
+        <article class="stat-card stat-card--pending">
+          <div class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15 14" />
+            </svg>
+          </div>
+          <div class="stat-content">
+            <span class="stat-label">Pending</span>
+            <strong class="stat-value" id="pendingCount">0</strong>
+          </div>
+        </article>
+
+        <article class="stat-card stat-card--completed">
+          <div class="stat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <div class="stat-content">
+            <span class="stat-label">Completed</span>
+            <strong class="stat-value" id="completedCount">0</strong>
+          </div>
+        </article>
+      </section>
+
+      <!-- Task Creation Card -->
+      <section class="composer-card" aria-label="Add a new task">
+        <form id="taskForm" class="task-form" novalidate>
+          <label for="taskInput" class="sr-only">New task description</label>
+          <div class="input-group">
+            <span class="input-leading-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="taskInput"
+              class="task-input"
+              placeholder="What needs to be accomplished today?"
+              maxlength="200"
+              autocomplete="off"
+              aria-describedby="formFeedback inputHint"
+            />
+            <button type="submit" class="btn btn-primary" id="addTaskBtn">
+              <span>Add Task</span>
+            </button>
+          </div>
+
+          <div class="composer-footer">
+            <p id="formFeedback" class="feedback-message" role="alert" aria-live="polite"></p>
+            <p id="inputHint" class="keyboard-hint">
+              Press <kbd>Enter</kbd> to add &middot; <kbd>Esc</kbd> to cancel edit
+            </p>
+          </div>
+        </form>
+      </section>
+
+      <!-- Task Columns: Pending & Completed -->
+      <section class="boards-grid" aria-label="Task lists">
+        <!-- Pending Tasks Panel -->
+        <section class="board-panel" aria-labelledby="pendingHeading">
+          <div class="board-header">
+            <div class="board-title-group">
+              <span class="status-dot status-dot--pending" aria-hidden="true"></span>
+              <h2 id="pendingHeading" class="board-title">Pending Tasks</h2>
+              <span class="count-badge count-badge--pending" id="pendingBadge">0</span>
+            </div>
+          </div>
+
+          <ul id="pendingList" class="task-list" aria-label="Pending tasks list"></ul>
+
+          <div id="pendingEmptyState" class="empty-state" hidden>
+            <div class="empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z" />
+              </svg>
+            </div>
+            <h3 class="empty-title" id="pendingEmptyTitle">No pending tasks</h3>
+            <p class="empty-description" id="pendingEmptyDesc">
+              Add a task above to start organizing your workflow.
+            </p>
+          </div>
+        </section>
+
+        <!-- Completed Tasks Panel -->
+        <section class="board-panel" aria-labelledby="completedHeading">
+          <div class="board-header">
+            <div class="board-title-group">
+              <span class="status-dot status-dot--completed" aria-hidden="true"></span>
+              <h2 id="completedHeading" class="board-title">Completed Tasks</h2>
+              <span class="count-badge count-badge--completed" id="completedBadge">0</span>
+            </div>
+            <button
+              type="button"
+              id="clearCompletedBtn"
+              class="btn btn-ghost btn-sm"
+              disabled
+              aria-label="Clear all completed tasks"
+            >
+              Clear Completed
+            </button>
+          </div>
+
+          <ul id="completedList" class="task-list" aria-label="Completed tasks list"></ul>
+
+          <div id="completedEmptyState" class="empty-state" hidden>
+            <div class="empty-icon empty-icon--muted" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="empty-title">No completed tasks yet</h3>
+            <p class="empty-description">
+              Check off a pending task to celebrate your progress here.
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>TaskFlow &middot; Oasis Infobyte Web Development &amp; Designing Internship (Level 2, Task 3) &middot; Saved locally in your browser</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
