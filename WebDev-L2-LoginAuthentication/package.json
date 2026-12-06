@@ -1,0 +1,28 @@
+{
+  "name": "securegate-login-authentication",
+  "version": "1.0.0",
+  "description": "SecureGate - Login Authentication System for Oasis Infobyte Web Development & Designing Internship (Level 2, Task 4)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "authentication",
+    "login",
+    "express",
+    "mysql",
+    "bcrypt",
+    "express-session",
+    "oasis-infobyte"
+  ],
+  "author": "Payal",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.12.0"
+  }
+}
